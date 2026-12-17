@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @yk
 - 👀 I’m interested in programming
-- 🌱 I’m currently learning computer science in software engineering
 - 💞️ I’m looking to collaborate on any pro team!!!
 - 📫 How to reach me:follow my ig yuken_l
 
